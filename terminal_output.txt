@@ -1,0 +1,82 @@
+Coexistence equilibrium (N, P): (2.040816, 8.121616)
+Constant history (N, P): [5. 2.]
+
+  (0.0, 0.0) late half-ranges [0. 0.] -> [0. 0.]
+  (2.0, 0.0) late half-ranges [6.07059548e-07 1.00578421e-06] -> [3.65655506e-09 5.90308691e-09]
+Sweep row 1/21 complete (tau2 = 0)
+Sweep row 2/21 complete (tau2 = 0.25)
+Sweep row 3/21 complete (tau2 = 0.5)
+Sweep row 4/21 complete (tau2 = 0.75)
+  (1.0, 1.0) late half-ranges [7.19292403e-10 1.17931620e-09] -> [4.65627537e-13 7.63833441e-13]
+  (2.0, 1.0) late half-ranges [1.17541373 1.79078757] -> [1.16558299 1.77512072]
+Sweep row 5/21 complete (tau2 = 1)
+Sweep row 6/21 complete (tau2 = 1.25)
+Sweep row 7/21 complete (tau2 = 1.5)
+Sweep row 8/21 complete (tau2 = 1.75)
+  (0.0, 2.0) late half-ranges [3.53717056e-13 4.28990177e-13] -> [0. 0.]
+  (1.0, 2.0) late half-ranges [0.0052788  0.00788996] -> [0.00078957 0.00118006]
+  (2.0, 2.0) late half-ranges [2.66685238 4.06554536] -> [2.66685276 4.06554443]
+Sweep row 9/21 complete (tau2 = 2)
+Sweep row 10/21 complete (tau2 = 2.25)
+Sweep row 11/21 complete (tau2 = 2.5)
+Sweep row 12/21 complete (tau2 = 2.75)
+Sweep row 13/21 complete (tau2 = 3)
+Sweep row 14/21 complete (tau2 = 3.25)
+Sweep row 15/21 complete (tau2 = 3.5)
+Sweep row 16/21 complete (tau2 = 3.75)
+Sweep row 17/21 complete (tau2 = 4)
+Sweep row 18/21 complete (tau2 = 4.25)
+Sweep row 19/21 complete (tau2 = 4.5)
+Sweep row 20/21 complete (tau2 = 4.75)
+Sweep row 21/21 complete (tau2 = 5)
+Smallest sampled populations over all full runs (N, P): [3.76053810e-09 3.45840875e-01]
+
+Heatmap window [900, 1500]
+Persistent in both late windows: 339/441
+Still changing above the amplitude floor: 25/441
+tau1 alone: first persistent delay 2.75; at delay 5, half-ranges [ 4.80709786 15.72524574]
+tau2 alone: first persistent delay 4.5; at delay 5, half-ranges [1.5399361  2.08208439]
+equal delays: first persistent delay 1.75; at delay 5, half-ranges [4.69307878 9.02901132]
+Mean half-range difference (larger tau1 minus larger tau2): [1.07677351 3.28231226]
+
+Follow-up half-ranges for [3000, 3300] and [5700, 6000]
+  (2.5, 0.0): [0.00136265 0.0021177 ] -> [2.55950624e-06 3.91699800e-06] (below the amplitude floor)
+  (2.25, 0.25): [7.14950958e-06 1.08680056e-05] -> [1.01588737e-10 1.51430868e-10] (below the amplitude floor)
+  (2.0, 0.5): [2.74389340e-08 4.00222326e-08] -> [1.90958360e-14 2.93098879e-14] (below the amplitude floor)
+  (2.25, 0.5): [0.51797534 0.79678714] -> [0.47694139 0.73316648] (still decaying)
+  (2.0, 0.75): [0.00663601 0.0099255 ] -> [6.93023266e-05 1.03657059e-04] (below the amplitude floor)
+  (1.75, 1.0): [2.06642792e-05 3.15571069e-05] -> [9.60845181e-10 1.39730094e-09] (below the amplitude floor)
+  (1.5, 1.25): [5.05303481e-08 7.69643353e-08] -> [1.57651669e-14 2.30926389e-14] (below the amplitude floor)
+  (1.75, 1.25): [0.31870405 0.47578729] -> [0.22890205 0.34232559] (still decaying)
+  (1.5, 1.5): [0.00205971 0.00307724] -> [7.73415784e-06 1.15550187e-05] (below the amplitude floor)
+  (1.25, 1.75): [5.25757415e-06 7.41974763e-06] -> [7.00510761e-11 9.90807436e-11] (below the amplitude floor)
+  (1.0, 2.0): [1.05049298e-08 1.47028665e-08] -> [1.11022302e-14 1.59872116e-14] (below the amplitude floor)
+  (1.25, 2.0): [0.0448457  0.06490615] -> [0.00381462 0.00559157] (still decaying)
+  (1.0, 2.25): [0.00014654 0.00020616] -> [4.51533979e-08 6.48706679e-08] (below the amplitude floor)
+  (0.75, 2.5): [3.17240773e-07 4.54531755e-07] -> [3.60822483e-13 4.93827201e-13] (below the amplitude floor)
+  (1.0, 2.5): [0.25715039 0.36981031] -> [0.16568804 0.23890596] (still decaying)
+  (0.75, 2.75): [0.00161151 0.00232583] -> [5.14802835e-06 7.42978056e-06] (below the amplitude floor)
+  (0.5, 3.0): [4.37411605e-06 5.96887459e-06] -> [5.16333643e-11 7.46300799e-11] (below the amplitude floor)
+  (0.75, 3.0): [0.51656819 0.73498444] -> [0.50613979 0.72011076] (persistent)
+  (0.25, 3.25): [9.37113565e-09 1.35694194e-08] -> [2.0206059e-14 2.7533531e-14] (below the amplitude floor)
+  (0.5, 3.25): [0.00933722 0.01299528] -> [0.00016975 0.00024149] (below the amplitude floor)
+  (0.25, 3.5): [3.09420795e-05 4.41036461e-05] -> [2.50401255e-09 3.56912544e-09] (below the amplitude floor)
+  (0.0, 3.75): [8.57887599e-08 1.12944491e-07] -> [2.84217094e-14 4.08562073e-14] (below the amplitude floor)
+  (0.25, 3.75): [0.03314288 0.04654596] -> [0.00228903 0.00321491] (still decaying)
+  (0.0, 4.0): [0.00014597 0.00020547] -> [5.26940944e-08 7.41742330e-08] (below the amplitude floor)
+  (0.0, 4.25): [0.08303136 0.11526612] -> [0.01616809 0.02244709] (still decaying)
+
+Refinement errors (trajectory, solver metrics, sampling metrics)
+  (0, 0): 3.23e-08, 1.78e-15, 0.00e+00
+  (1, 1): 3.80e-07, 9.77e-15, 7.99e-15
+  (2, 2): 6.58e-06, 8.25e-08, 1.24e-07
+  (2, 0): 7.13e-07, 1.15e-11, 1.09e-11
+  (0, 2): 2.09e-07, 1.33e-15, 0.00e+00
+  (1, 2): 3.00e-07, 1.27e-08, 3.85e-08
+  (2, 1): 6.03e-06, 4.26e-07, 2.48e-05
+  (5.0, 0): 1.02e-05, 6.72e-08, 1.32e-07
+  (0, 5.0): 3.34e-06, 2.00e-07, 1.00e-05
+  (5.0, 5.0): 5.56e-06, 1.72e-08, 1.23e-07
+  (0.5, 3.5): 3.09e-07, 1.18e-08, 5.04e-06
+  (2.25, 0.5): 2.36e-05, 2.90e-08, 4.96e-06
+Largest refinement errors: [2.36104207e-05 4.26479438e-07 2.48145817e-05]
